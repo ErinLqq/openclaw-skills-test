@@ -1,0 +1,11 @@
+# List Operations 模块依赖
+# 这是一个纯Python模块，无外部依赖
+
+# 开发依赖（可选）
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=0.990
+
+# 运行示例
+python>=3.7

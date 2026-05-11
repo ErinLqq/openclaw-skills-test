@@ -105,10 +105,46 @@ print(get_min_value(strings))  # apple (按字母顺序)
 
 ## 🧪 运行测试
 
-直接运行程序查看所有示例：
-
+### 运行示例程序
 ```bash
 python3 list_operations.py
+```
+
+### 运行单元测试
+```bash
+python3 test_list_operations.py
+```
+
+### 测试输出示例
+```
+开始运行列表操作模块测试...
+==================================================
+测试 get_list_value...
+✅ get_list_value 测试通过
+
+测试 get_min_value...
+✅ get_min_value 测试通过
+
+测试 get_min_value_with_index...
+✅ get_min_value_with_index 测试通过
+
+测试 get_min_custom...
+✅ get_min_custom 测试通过
+
+测试 get_min_nested...
+✅ get_min_nested 测试通过
+
+测试 find_all_min_indices...
+✅ find_all_min_indices 测试通过
+
+测试 get_safe_slice...
+✅ get_safe_slice 测试通过
+
+测试边界情况...
+✅ 边界情况测试通过
+
+==================================================
+🎉 所有测试通过！
 ```
 
 输出示例：
